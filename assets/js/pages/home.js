@@ -166,7 +166,7 @@ function renderHomeContent() {
       <div class="ae-hero-meta">
         <span>Co-Founders: ${escapeHtml(PORTAL_META.cofounders[0].name)} (${escapeHtml(PORTAL_META.cofounders[0].handle)}) &amp; ${escapeHtml(PORTAL_META.cofounders[1].name)} (${escapeHtml(PORTAL_META.cofounders[1].handle)})</span>
         <span aria-hidden="true">&middot;</span>
-        <span>70/30 Arena ELO (Seed 60 &middot; Track #16 Seed 300) &middot; Dual-Edge Live Dec 2026</span>
+        <span>Weighted (70/30) Arena Seed 60 &middot; TRK-16 RMS Seed 240.00 &middot; 14 Federated Portals (1 Core + 13 Subsites)</span>
       </div>
       <div class="ae-hero-actions">
         <a href="${escapeHtml(resolveRoute('rollout/'))}" class="ae-btn-primary">Explore V0&ndash;V11 Rollout</a>
@@ -220,20 +220,22 @@ function renderHomeContent() {
     <section class="ae-section" aria-labelledby="portal-governance">
       ${renderSectionHeading(
         'portal-governance',
-        '70/30 ELO Architecture, Portal Status & Governance',
-        'Canonical weighted ELO seeds, staged subject arena cadence, First 500 cohort rules, and official release bulletins.'
+        '20-ELO Non-Monotonic Architecture, Portal Status & Dynamic Governance',
+        '100 Canonical ELO Ranks & Divisions (60 Arena Tiers + 40 Non-Arena Tiers), Weighted (70/30) Arena ELO, TRK-16 RMS (Seed 240.00), and TRK-18/TRK-19 mutual exclusion.'
       )}
       <div class="grid-2x2">
         <article class="ae-card">
           <div class="ae-card-meta">
-            <span class="text-cyan">Canonical 70/30 Formula</span>
+            <span class="text-cyan">Weighted (70/30) &amp; TRK-16 RMS</span>
             <span aria-hidden="true">&middot;</span>
-            <span class="mono-tabular">Seed 60 / Track #16 Seed 300</span>
+            <span class="mono-tabular">Seed 60 / TRK-16 Seed 240.00</span>
           </div>
           <h3 class="ae-card-title">${escapeHtml(ELO_ARCHITECTURE.formula)}</h3>
           <p class="ae-card-body">
-            General Tracks start at Seed 200 and Expert Tracks at Seed 0, yielding a Core Arena baseline of
-            (0.70 &times; 0) + (0.30 &times; 200) = 60 across TRK-11&ndash;15 and 5 &times; 60 = 300 for Track #16 Overall All-Rounder.
+            ${escapeHtml(ELO_ARCHITECTURE.nonMonotonicPolicy)}
+            ${escapeHtml(ELO_ARCHITECTURE.canonicalRanksSummary)}.
+            General (200) + Expert (0) yields Weighted (70/30) Seed 60 (e.g., General 1850 &amp; Expert 2150 &rarr; 2060), feeding TRK-16 RMS:
+            <span class="mono-tabular">${escapeHtml(ELO_ARCHITECTURE.overallFormula)}</span>.
           </p>
           <ul class="ae-card-list">
             ${eloTracksHtml}
@@ -242,23 +244,23 @@ function renderHomeContent() {
 
         <article class="ae-card">
           <div class="ae-card-meta">
-            <span class="text-violet">Staged Portal Unlock</span>
+            <span class="text-violet">Staged Portal Unlock &amp; Edge Stack</span>
             <span aria-hidden="true">&middot;</span>
             <span class="mono-tabular">Dec 2026 &ndash; Mar 2027</span>
           </div>
-          <h3 class="ae-card-title">December Mixed/Seasonal &amp; Sequential #01&ndash;#04</h3>
+          <h3 class="ae-card-title">14 Federated Portals (1 Core + 13 Subsites) &amp; Cadence</h3>
           <p class="ae-card-body">
-            December 2026 runs Mixed Olympiad (#05) &amp; custom seasonal contests exclusively while single-domain arenas unlock sequentially starting Mid-January 2027.
+            GitHub Pages + Cloudflare Workers (Secret Vault, Zero GitHub Actions in Live Flow) + Firebase (98% Firestore Read-Shield; GitHub Actions strictly for offline CI &amp; Zero-PII archival).
           </p>
           <ul class="ae-card-list">
-            <li><strong>Dec 16&ndash;19 (V1.0&ndash;V1.3):</strong> Core #00 + Mixed #05 General Only (TRK-05, Seed 200), Duels, 12 Bots &amp; Standings #07.</li>
-            <li><strong>Dec 20 (V1.4):</strong> Expert Mode (TRK-10, Seed 0) activating 70/30 Arena ELO + Arithmo Forge (#10).</li>
-            <li><strong>Dec 21&ndash;31 (V2.0&ndash;V2.2):</strong> BdMO Special Warm-Up (TRK-17 Seed 500) &amp; Mixed/Seasonal contests only.</li>
-            <li><strong>Mid-Jan &ndash; Mar 2027 (V3.1):</strong> #01 Number Theory &rarr; #02 Algebra &rarr; #03 Geometry &rarr; #04 Combinatorics sequential 2-month unlock.</li>
+            <li><strong>Dec 16&ndash;19 (v1.0 Core &ndash; V1.3):</strong> Core #00 + Mixed #05 General Only (TRK-05, Seed 200), Duels, 12 Bots &amp; Standings #07.</li>
+            <li><strong>Dec 20 (V1.4):</strong> Expert Mode (TRK-10, Seed 0) activating Weighted (70/30) Arena ELO (Seed 60) + T-30s Pre-Match Contract Lock + Arithmo Forge (#10).</li>
+            <li><strong>Dec 21&ndash;31 (V2.0&ndash;V2.2):</strong> BdMO Warm-Up (TRK-17 Seed 0, 500-baseline 6-contest provisional) &amp; Mixed/Seasonal contests only.</li>
+            <li><strong>Mid-Jan &ndash; Mar 2027 (V3.1):</strong> #01 NT &rarr; #02 Alg &rarr; #03 Geo &rarr; #04 Comb sequential unlock &amp; Mon&ndash;Thu Daily, Fri Flagship, Sat Special &amp; Periodic Sunday Mega cadence.</li>
           </ul>
           <div>
             <a href="${escapeHtml(resolveRoute('vision/#portal-map'))}" class="text-cyan" style="font-size: 0.88rem; font-weight: 600;">
-              Inspect all 14 portal status badges &rarr;
+              Inspect all 14 Federated Portals (1 Core + 13 Subsites) &rarr;
             </a>
           </div>
         </article>

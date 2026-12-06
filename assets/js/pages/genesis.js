@@ -267,7 +267,7 @@ function renderGenesisMain() {
       ${renderSectionHeading(
         'referral-and-dual-domain',
         'Verified Referral Milestone & Day-1 Dual-Edge Domain Architecture',
-        'Closed-loop Arithmo Wallet referral rewards and seamless Custom .com + 14 GitHub Pages continuity live from initial launch.'
+        'Closed-loop Arithmo Wallet referral rewards and seamless Custom .com + 14 Federated Portals (1 Core + 13 Subsites) continuity live from initial launch.'
       )}
       <div class="grid-2x2">
         <article id="referral-milestone" class="ae-card">

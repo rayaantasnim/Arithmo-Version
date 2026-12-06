@@ -50,9 +50,9 @@ function getTypeAccentClass(accent) {
  * - All 5 extensionless portal routes
  * - All 20 decimal releases (Phase 0, V1.0–V10.3, V11.0+)
  * - All 8 Official Release Notices (NOTICE-2026-01 to NOTICE-2026-08)
- * - 70/30 Arena ELO Formula & Track Seed Baselines
+ * - Weighted (70/30) Arena ELO, TRK-16 RMS (Seed 240.00), & Non-Monotonic 20-Track Seeds
  * - Early-Bird 2x2 Anti-Squatting rule, 4 Cohorts & Legacy Medals
- * - All 8 Autonomous Spin-Off verticals & 14 Federated Portals
+ * - All 8 Autonomous Spin-Off verticals & 14 Federated Portals (1 Core + 13 Subsites)
  */
 export function buildCommandPaletteIndex() {
   const items = [];
@@ -91,12 +91,12 @@ export function buildCommandPaletteIndex() {
   }
 
   items.push({
-    type: 'ELO Formula & Seeds',
+    type: 'ELO Formula & Seeds (Non-Monotonic)',
     accent: 'cyan',
-    title: ELO_ARCHITECTURE.formula,
-    subtitle: `General Seed ${ELO_ARCHITECTURE.generalSeed} · Expert Seed ${ELO_ARCHITECTURE.expertSeed} · Core Arena Seed ${ELO_ARCHITECTURE.arenaAverageSeed} · Track #16 Seed ${ELO_ARCHITECTURE.overallAllRounderSeed} · Track #17 Seed ${ELO_ARCHITECTURE.championshipBackendSeed}`,
+    title: `${ELO_ARCHITECTURE.formula} · TRK-16 RMS Seed ${ELO_ARCHITECTURE.overallAllRounderSeed}.00`,
+    subtitle: `General Seed ${ELO_ARCHITECTURE.generalSeed} · Expert Seed ${ELO_ARCHITECTURE.expertSeed} · Core Arena Seed ${ELO_ARCHITECTURE.arenaAverageSeed} · TRK-16 RMS Seed ${ELO_ARCHITECTURE.overallAllRounderSeed}.00 · TRK-17 Seed ${ELO_ARCHITECTURE.championshipActualSeed} (${ELO_ARCHITECTURE.championshipProvisionalBaseline}-baseline 6-contest provisional)`,
     href: resolveRoute('#portal-governance'),
-    keywords: `70/30 arena elo formula seed 60 seed 300 seed 200 seed 0 seed 500 trk-01 trk-05 trk-10 trk-11 trk-15 trk-16 trk-17`.toLowerCase(),
+    keywords: `weighted 70/30 arena elo rms formula seed 60 seed 240 240.00 seed 200 seed 0 500-baseline provisional non-monotonic 100 canonical ranks 60 arena tiers 40 non-arena tiers mutual exclusion trk-01 trk-05 trk-10 trk-11 trk-15 trk-16 trk-17 trk-18 trk-19 trk-20 0.075`.toLowerCase(),
   });
 
   items.push({

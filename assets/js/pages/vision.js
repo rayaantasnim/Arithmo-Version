@@ -113,7 +113,7 @@ function renderPortalDirectoryCards(portals) {
           <span class="text-amber">No Matching Portals</span>
         </div>
         <h3 class="ae-card-title">No federated portals match your filter</h3>
-        <p class="ae-card-body">Reset the portal group or search query to inspect all 14 portals (#00 to #13).</p>
+        <p class="ae-card-body">Reset the portal group or search query to inspect all 14 Federated Portals (1 Core + 13 Subsites) (#00 to #13).</p>
         <div>
           <button type="button" class="ae-btn-compact ae-btn-compact--primary" id="ae-portal-empty-reset">
             Reset Portal Filter
@@ -182,9 +182,9 @@ function renderVisionMain() {
   return `
     <section class="ae-hero" aria-labelledby="vision-hero-title">
       <div class="ae-kicker">05. Vision &amp; 8 Spin-Offs &middot; Year-1 Zero-Burn to 20-Year Holding Group</div>
-      <h1 id="vision-hero-title" class="ae-hero-title">20-Year Holding Vision, 8 Spin-Off Verticals &amp; 14-Portal Architecture</h1>
+      <h1 id="vision-hero-title" class="ae-hero-title">20-Year Holding Vision, 8 Spin-Off Verticals &amp; 14 Federated Portals (1 Core + 13 Subsites)</h1>
       <p class="ae-hero-lead">
-        Zero-burn Year-1 unit economics ($0 VC Debt, 98% Read-Shield Firestore savings, client-side Miller-Rabin &amp; BigInt)
+        Zero-burn Year-1 unit economics ($0 VC Debt on GitHub Pages + Cloudflare Workers Secret Vault + Firebase 98% Read-Shield with Zero GitHub Actions in Live Flow, plus client-side Miller-Rabin &amp; BigInt)
         scaling into the Olympiad Edge 20-Year Holding Group ($1.5B&ndash;$3.0B valuation target across 8 spin-offs)
         while keeping student rated competitions 100% Free Forever.
       </p>
@@ -229,8 +229,8 @@ function renderVisionMain() {
     <section class="ae-section" aria-labelledby="portal-map">
       ${renderSectionHeading(
         'portal-map',
-        'Complete 14-Portal Federated Matrix (Portal #00 to Portal #13)',
-        'Filter across all 14 specialized micro-frontends (#00 & #05 Day-1 Dec 16, #10 Forge Dec 20, #01–#04 sequential Mid-Jan–Mar 2027) unified via Arithmo-Core-SDK.'
+        '14 Federated Portals (1 Core + 13 Subsites) Matrix (Portal #00 to Portal #13)',
+        'Filter across all 14 Federated Portals (1 Core + 13 Subsites) (#00 v1.0 Core & #05 Day-1 Dec 16, #10 Forge Dec 20, #01–#04 sequential Mid-Jan–Mar 2027) unified via Arithmo-Core-SDK.'
       )}
 
       <div class="ae-notice-filter-grid" style="margin-top: 0; margin-bottom: 24px;">
@@ -242,7 +242,7 @@ function renderVisionMain() {
         </div>
 
         <div class="ae-filter-field">
-          <label for="ae-portal-search" class="ae-label">Search 14 Portals (#00 – #13)</label>
+          <label for="ae-portal-search" class="ae-label">Search 14 Federated Portals (#00 – #13)</label>
           <input
             id="ae-portal-search"
             class="ae-input"
@@ -254,7 +254,7 @@ function renderVisionMain() {
       </div>
 
       <div class="ae-card-meta" id="ae-portal-count" style="margin-bottom: 16px;" aria-live="polite">
-        Showing 14 of 14 Federated Portals
+        Showing 14 of 14 Federated Portals (1 Core + 13 Subsites)
       </div>
 
       <div class="grid-2x2" id="ae-portal-grid">

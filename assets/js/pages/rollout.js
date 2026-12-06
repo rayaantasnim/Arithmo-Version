@@ -134,8 +134,8 @@ function renderRolloutMain() {
       <div class="ae-kicker">02. Rollout Timeline &middot; Phase 0 through V11.0+ &middot; 20 Standalone Releases</div>
       <h1 id="rollout-hero-title" class="ae-hero-title">Decimal Rollout Timeline (Dec 2026 &ndash; March 2027)</h1>
       <p class="ae-hero-lead">
-        Staged release specification enforcing 70/30 Arena ELO (Seed 60 / Track #16 Seed 300): Dec 16&ndash;19
-        Pure General + Mixed Olympiad (#05), Dec 20 Expert Mode (TRK-10) + Arithmo Forge (#10), Dec 21&ndash;31
+        Staged release specification enforcing Weighted (70/30) Arena ELO (Seed 60) &amp; TRK-16 RMS (Seed 240.00) across all 20 non-monotonic tracks: Dec 16&ndash;19
+        v1.0 Core Pure General + Mixed Olympiad (#05), Dec 20 Expert Mode (TRK-10) + Arithmo Forge (#10), Dec 21&ndash;31
         BdMO &amp; Seasonal Mixed contests, Mid-Jan&ndash;Mar sequential unlock of Arenas #01&ndash;#04, and the March 31 World Cup.
       </p>
     </section>

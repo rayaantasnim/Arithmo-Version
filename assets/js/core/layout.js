@@ -296,7 +296,7 @@ export function mountPortalLayout({ activeRouteId, pageTitle, renderMain }) {
                 </a>
               </li>
               <li>
-                <a href="https://rayaantasnim.github.io/Arithmo-Edge/" target="_blank" rel="noopener noreferrer">
+                <a href="https://arithmo-edge.github.io/" target="_blank" rel="noopener noreferrer">
                   Master Showcase (Arithmo-Edge)
                 </a>
               </li>
@@ -319,7 +319,7 @@ export function mountPortalLayout({ activeRouteId, pageTitle, renderMain }) {
 
         <div class="ae-footer-bottom">
           <span>&copy; 2026&ndash;2027 Arithmo-Edge &middot; Powered by ${escapeHtml(PORTAL_META.poweredBy)}</span>
-          <span class="mono-tabular">Dual-Edge: Custom .com + GitHub Pages Live Dec 2026 &middot; World Cup Finale: Mar 31, 2027</span>
+          <span class="mono-tabular">Dual-Edge: Custom .com + 14 Federated Portals (1 Core + 13 Subsites) Live Dec 2026 &middot; World Cup Finale: Mar 31, 2027</span>
         </div>
       </div>
     </footer>

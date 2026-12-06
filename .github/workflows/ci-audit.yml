@@ -60,11 +60,11 @@ jobs:
             const fs = require("fs");
             const path = require("path");
             const pages = [
-              { file: "index.html", canonical: "https://rayaantasnim.github.io/Arithmo-Version/" },
-              { file: "rollout/index.html", canonical: "https://rayaantasnim.github.io/Arithmo-Version/rollout/" },
-              { file: "notices/index.html", canonical: "https://rayaantasnim.github.io/Arithmo-Version/notices/" },
-              { file: "genesis/index.html", canonical: "https://rayaantasnim.github.io/Arithmo-Version/genesis/" },
-              { file: "vision/index.html", canonical: "https://rayaantasnim.github.io/Arithmo-Version/vision/" }
+              { file: "index.html", canonical: "https://arithmo-edge.github.io/Arithmo-Version/" },
+              { file: "rollout/index.html", canonical: "https://arithmo-edge.github.io/Arithmo-Version/rollout/" },
+              { file: "notices/index.html", canonical: "https://arithmo-edge.github.io/Arithmo-Version/notices/" },
+              { file: "genesis/index.html", canonical: "https://arithmo-edge.github.io/Arithmo-Version/genesis/" },
+              { file: "vision/index.html", canonical: "https://arithmo-edge.github.io/Arithmo-Version/vision/" }
             ];
 
             for (const { file, canonical } of pages) {
